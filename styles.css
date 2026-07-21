@@ -1,0 +1,324 @@
+/* =========================================================
+   1. RESET Y CONFIGURACION BASICA
+   ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1f2430;
+  background-color: #fbfaf8;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Contenedor central de la pagina */
+.contenedor {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Titulos pequenos decorativos */
+.subtitulo {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #2f5d50;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* =========================================================
+   2. NAVEGACION
+   ========================================================= */
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e4e2dd;
+  padding: 15px 0;
+}
+
+.header__flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.logo span {
+  color: #d97757;
+}
+
+.nav__lista {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav__enlace {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.nav__enlace:hover {
+  color: #2f5d50;
+}
+
+/* =========================================================
+   3. HERO SECTION
+   ========================================================= */
+.hero {
+  padding: 80px 0;
+  background-color: #f5f3ef;
+}
+
+.hero__etiqueta {
+  color: #2f5d50;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero__titulo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  max-width: 800px;
+}
+
+.hero__descripcion {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 25px;
+  max-width: 600px;
+}
+
+.boton {
+  display: inline-block;
+  background-color: #2f5d50;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.boton:hover {
+  background-color: #22443a;
+}
+
+/* =========================================================
+   4. SOBRE MI
+   ========================================================= */
+.sobre-mi {
+  padding: 60px 0;
+}
+
+.sobre-mi__flex {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.sobre-mi__texto {
+  flex: 1;
+}
+
+.sobre-mi__texto h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.habilidades {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.habilidad {
+  background-color: #dcebe6;
+  color: #2f5d50;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 4px;
+}
+
+.sobre-mi__tarjeta {
+  flex: 1;
+  background-color: #14181f;
+  color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+/* =========================================================
+   5. PROYECTOS
+   ========================================================= */
+.proyectos {
+  padding: 60px 0;
+  background-color: #f5f3ef;
+}
+
+.seccion-titulo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.proyectos__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #e4e2dd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tarjeta__color {
+  height: 120px;
+}
+
+.tarjeta__color--1 { background-color: #2b9c7c; }
+.tarjeta__color--2 { background-color: #d97757; }
+.tarjeta__color--3 { background-color: #3d5a80; }
+
+.tarjeta__cuerpo {
+  padding: 20px;
+}
+
+.tarjeta__cuerpo h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  margin-bottom: 10px;
+}
+
+.tarjeta__cuerpo p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.tarjeta__tags {
+  display: flex;
+  gap: 5px;
+}
+
+.tag {
+  background-color: #f0f0f0;
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* =========================================================
+   6. CONTACTO
+   ========================================================= */
+.contacto {
+  padding: 60px 0;
+  background-color: #14181f;
+  color: #ffffff;
+  text-align: center;
+}
+
+.contacto .subtitulo {
+  color: #d97757;
+}
+
+.contacto h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.contacto p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.boton-contacto {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #14181f;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.boton-contacto:hover {
+  background-color: #f0f0f0;
+}
+
+/* =========================================================
+   7. FOOTER
+   ========================================================= */
+.footer {
+  background-color: #0b0d11;
+  color: #888;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
+.footer__flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer__enlaces {
+  display: flex;
+  gap: 15px;
+}
+
+.footer__enlaces a:hover {
+  color: #ffffff;
+}
+
+/* =========================================================
+   8. RESPONSIVE (PANTALLAS MOVILES)
+   ========================================================= */
+@media (max-width: 768px) {
+  /* La barra de navegacion se apila verticalmente */
+  .header__flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* El sobre mi pasa a una sola columna */
+  .sobre-mi__flex {
+    flex-direction: column;
+  }
+
+  /* Los proyectos pasan de 3 columnas a 1 sola */
+  .proyectos__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* El footer se apila al centro */
+  .footer__flex {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .hero__titulo {
+    font-size: 2rem;
+  }
+}

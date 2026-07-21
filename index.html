@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAMUEL FIGUEROA APRENDIZ SENA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER: Navegacion simple -->
+  <header class="header">
+    <div class="contenedor header__flex">
+      <a href="#inicio" class="logo">S.F💻<span>.</span></a>
+      <nav class="nav">
+        <ul class="nav__lista">
+          <li><a href="#inicio" class="nav__enlace">Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav__enlace">Sobre mi</a></li>
+          <li><a href="#proyectos" class="nav__enlace">Proyectos</a></li>
+          <li><a href="#contacto" class="nav__enlace">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+      <div class="contenedor">
+        <p class="hero__etiqueta">Hola, mucho gusto</p>
+        <h1 class="hero__titulo">Mi Portafolio</h1>
+        <p class="hero__descripcion">
+          Soy aprendiz de Analisis y Desarrollo de Software (ADSO) en el SENA. Este portafolio
+          resume quien soy, como trabajo y la expriencia que tengo en esto de la programacion 
+        </p>
+        <a href="#proyectos" class="boton">Ver proyectos</a>
+      </div>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="sobre-mi">
+      <div class="contenedor sobre-mi__flex">
+        <div class="sobre-mi__texto">
+          <p class="subtitulo">Sobre mi</p>
+          <h2>Sobre MI</h2>
+          <p>
+           Mi camino en la programación empezó buscando entender la lógica, el diseño y la experiencia del usuario antes de tocar el código. Con esa base clara, hoy cuento con conocimientos en JavaScript, TypeScript, Java e HTML para llevar esas ideas a la realidad.
+          </p>
+          <div class="habilidades">
+            <span class="habilidad">JavaScript</span>
+            <span class="habilidad">TypeScript</span>
+            <span class="habilidad">HTML y CSS</span>
+              <span class="habilidad">MySQL</span>
+          </div>
+        </div>
+        <div class="sobre-mi__tarjeta">
+          <p>"Aqui iria mi foto (Luego la pongo)"</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="proyectos">
+      <div class="contenedor">
+        <p class="subtitulo">Portafolio</p>
+        <h2 class="seccion-titulo">Proyectos recientes</h2>
+
+        <div class="proyectos__grid">
+        
+          <article class="tarjeta">
+            <div class="tarjeta__color tarjeta__color--1"></div>
+            <div class="tarjeta__cuerpo">
+              <h3>Gestor de Asistemcias</h3>
+              <p>Aplicacion que permite a los aprendices visualizar el control de asitencias y a los tutores editarlas ,
+                 añadirlas y visualizarlas</p>
+              <div class="tarjeta__tags">
+                <span class="tag">HTML</span>
+                <span class="tag">TS</span>
+                <span class="tag">JS</span>
+              </div>
+            </div>
+          </article>
+
+  
+          <article class="tarjeta">
+            <div class="tarjeta__color tarjeta__color--2"></div>
+            <div class="tarjeta__cuerpo">
+              <h3>Gestor de Biblioeteca </h3>
+              <p>Genera registros de libros y autores a traves de datatables</p>
+              <div class="tarjeta__tags">
+                <span class="tag">HTML</span>
+                <span class="tag">JS</span>
+                <span class="tag">ts</span>
+              </div>
+            </div>
+          </article>
+
+    
+          <article class="tarjeta">
+            <div class="tarjeta__color tarjeta__color--3"></div>
+            <div class="tarjeta__cuerpo">
+              <h3>Sistema Clinico</h3>
+              <p>Sistema donde en el que se puede gestionar citas , registrar , editar , buscarla por filtros determinados como el nombre del doctor 
+                o el identificador unico del paciente 
+              </p>
+              <div class="tarjeta__tags">
+                <span class="tag">API</span>
+                <span class="tag">JS</span>
+                <span class="tag">ts</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+  <footer class="footer">
+    <div class="contenedor footer__flex">
+      <p>&copy; 2026 Samuel Figueroa. Todos los derechos reservados.</p>
+      <div class="footer__enlaces">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mi</a>
+        <a href="#proyectos">Proyectos</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
